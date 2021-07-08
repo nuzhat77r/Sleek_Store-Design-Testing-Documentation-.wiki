@@ -25,21 +25,21 @@
 
 ### 2 Overall Description 3 
 
-    2.1 User Classes and Characteristics . . . . . . . . . . .3
+2.1 User Classes and Characteristics . . . . . . . . . . .3
 
-    2.2 User Needs . . .  . . . . . . . . . . . . . . . . . .(3-4)
+2.2 User Needs . . .  . . . . . . . . . . . . . . . . . .(3-4)
 
-    2.3 Operating Environment . . . . . . . . . . . . . . . . 4
+2.3 Operating Environment . . . . . . . . . . . . . . . . 4
 
-    2.4 Constraints . . . . . . . . . . . . . . . . . . . . . 4
+2.4 Constraints . . . . . . . . . . . . . . . . . . . . . 4
 
-    2.5 Assumptions . . . . . . . . . . . . . . . . . . . . . 5
+2.5 Assumptions . . . . . . . . . . . . . . . . . . . . . 5
 
 ### 3 Requirements 6 
 
-    3.1 Functional Requirements . . . . .. . . . . . . . . . (6-9)
+3.1 Functional Requirements . . . . .. . . . . . . . . . (6-9)
 
-    3.2 Non Functional Requirements . . . . . . . . . . . .. (9-10)
+3.2 Non Functional Requirements . . . . . . . . . . . .. (9-10)
 
  
  
