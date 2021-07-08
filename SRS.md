@@ -111,15 +111,22 @@ items faster than ever as the vehicle which is like a shop itself will reach the
 first of all, Customers should need the information before they consume anything from the 
 system. Our Web-application shall contain detailed information about the product, price, 
 availability, physical shop Address. 
-## Searching item: User can search item by their needs and can get info about that product. 
-## Customer Registration: To order something customer needs to register first. Name, id, address, 
+## Searching item: 
+   User can search item by their needs and can get info about that product. 
+## Customer Registration: 
+   To order something customer needs to register first. Name, id, address, 
 phone number will be saved on DBMS.
-## Update Info/Delete Info: Customer can update/delete his/her info
-## Login-Customer: After registration, user needs to login with personal email id, password. 
+## Update Info/Delete Info: 
+   Customer can update/delete his/her info
+## Login-Customer: 
+   After registration, user needs to login with personal email id, password. 
    Logout: Customer can log out
-## Change Password: Customer/User can change or reset their password.
-## Cart: Products can add to cart or can be removed from cart.
-## Give Orders & Payment: With product list, customer can give Order. Selected items from cart 
+## Change Password: 
+   Customer/User can change or reset their password.
+## Cart: 
+   Products can add to cart or can be removed from cart.
+## Give Orders & Payment:
+   With product list, customer can give Order. Selected items from cart 
 will be ordered.
  Order received: Till now received order of that customer will be shown.
  Order running: Till now running order will be shown once the order has done then 
@@ -151,10 +158,10 @@ We will have 6 main features in our project. Each member will implement 2 featur
 There will be some sub-features under the main features. These features are going to 
 described as “User Story” format.
 ### 3.1.1-
-As a user I am a Customer or an admin 
-I want to do the registration on this website 
+**As a user** I am a Customer or an admin 
+**I want to** do the registration on this website 
 So that, I can buy cloths through this website or access the ordering process. 
-Confirmation/Acceptance:
+**Confirmation/Acceptance:**
 There should be a few confirmation or pop up notification in the page.
 • Shop owner (Admin) and customer will provide the first name, last name, email address, 
 user name re-type password and password. Admin/ customer will get a confirmation 
@@ -178,20 +185,20 @@ found”.
 • Customer can also see the stocked out products and can give a request to the admin to restock 
 it.
 ### 3.1.3-
-As a user I might be a customer or a admin. 
-I want to login on the website.
-So that, I can be able to buy (customer) or sell (admin) products.
-Confirmation/Acceptance criteria:
+**As a user** I might be a customer or a admin. 
+**I want to** login on the website.
+**So that,** I can be able to buy (customer) or sell (admin) products.
+**Confirmation/Acceptance criteria:**
 • In order to login, Customer/Admin requires to have an email address, first name, last name, 
 contact number
 • Then customer/admin need to put password.
 • After getting verification confirmation from email, login process will be completed.
 • Customer/Admin can’t do the transection/order process without login.
 ### 3.1.4-
-As a user: I am a customer.
-I want to add my desirable cloths to cart. 
-So that, I can give order my chosen dress.
-Confirmation/Acceptance criteria:
+**As a user:** I am a customer.
+**I want to** add my desirable cloths to cart. 
+**So that,** I can give order my chosen dress.
+**Confirmation/Acceptance criteria:**
 • There will be displayed some dresses in the home page. From there Customer can add the dress 
 to cart. The quantity, product id, customer name, address, id will be saved into Admin’s 
 database.
@@ -202,10 +209,10 @@ The quantity, product id, name, address, id will be deleted from Admin’s datab
 and Login first. As the admin needs the customer information to process the orders. 
 • Customer can see the payment and review option 
 ### 3.1.5-
-As a user: I am a customer.
-I want to change my registration password.
-So that, I can get back my previous account in the clothing store.
-Confirmation/Acceptance:
+**As a user:** I am a customer.
+**I want to** change my registration password.
+**So that, **I can get back my previous account in the clothing store.
+**Confirmation/Acceptance:**
 • Customer will click on the forgot password in the login section.
 • Customer will get a verification number in my previously used email account.
 • Admin will ask for that pin number.
@@ -214,10 +221,10 @@ Confirmation/Acceptance:
 address.
 • Customer’s new data will be updated on Admin’s database.
 ### 3.1.6-
-As a user I am a customer.
-I want to give order and clear my payments.
-So that, I can give order my cloths and get it as soon as possible.
-Confirmation/Acceptance criteria:
+**As a user** I am a customer.
+**I want to** give order and clear my payments.
+**So that,** I can give order my cloths and get it as soon as possible.
+**Confirmation/Acceptance criteria:**
 • After signing up as provider with a unique email, I can see my name, address, phone 
 number. 
 • By shop id I can see the product details, quantity, payable amount for that product.
