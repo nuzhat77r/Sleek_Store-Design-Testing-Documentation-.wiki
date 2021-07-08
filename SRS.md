@@ -117,11 +117,11 @@ availability, physical shop Address.
    To order something customer needs to register first. Name, id, address, 
 phone number will be saved on DBMS.
    ### Update Info/Delete Info: 
-       Customer can update/delete his/her info
+       Customer can update/delete his/her info.
 ## Login-Customer: 
    After registration, user needs to login with personal email id, password. 
    ### Logout: 
-       Customer can log out
+       Customer can log out.
 ## Change Password: 
    Customer/User can change or reset their password.
 ## Cart: 
@@ -161,31 +161,31 @@ We will have 6 main features in our project. Each member will implement 2 featur
 There will be some sub-features under the main features. These features are going to 
 described as “User Story” format.
 ### 3.1.1-
-**As a user** I am a Customer or an admin 
-**I want to** do the registration on this website 
-So that, I can buy cloths through this website or access the ordering process. 
-**Confirmation/Acceptance:**
-There should be a few confirmation or pop up notification in the page.
-• Shop owner (Admin) and customer will provide the first name, last name, email address, 
+  **As a user** I am a Customer or an admin 
+  **I want to** do the registration on this website 
+  **So that**t, I can buy cloths through this website or access the ordering process. 
+  **Confirmation/Acceptance:**
+  There should be a few confirmation or pop up notification in the page.
+  • Shop owner (Admin) and customer will provide the first name, last name, email address, 
 user name re-type password and password. Admin/ customer will get a confirmation 
 mail. Like, Registration completed successfully.
-• For username choosing Admin/customer can get message “This user name is already 
+  • For username choosing Admin/customer can get message “This user name is already 
 exists”.
-• If Admin/Customer missed anything to fill-up he/she can get message "Please give your 
+  • If Admin/Customer missed anything to fill-up he/she can get message "Please give your 
 email first".
-• User/admin can get message like "Please give your pin number which is sent to your 
+  • User/admin can get message like "Please give your pin number which is sent to your 
 valid email account" for identity verification.
 As a user I am a customer. 
 I want to search my desirable dress which I want to look at.
 So that, I can get my dress as soon as possible.
 Confirmation/Acceptance criteria:
-• After signing up as customer with my email, in the search shop menu, customer will able to find 
+  • After signing up as customer with my email, in the search shop menu, customer will able to find 
 the cloth easily. 
-• If any product is not available than the page will pop customer out with message “Product not 
+  • If any product is not available than the page will pop customer out with message “Product not 
 found”.
-• Customer can see some products are already sorted by their category.
-• Customer can categorize the product by their price, name.
-• Customer can also see the stocked out products and can give a request to the admin to restock 
+  • Customer can see some products are already sorted by their category.
+  • Customer can categorize the product by their price, name.
+  • Customer can also see the stocked out products and can give a request to the admin to restock 
 it.
 ### 3.1.3-
 **As a user** I might be a customer or a admin. 
@@ -251,4 +251,4 @@ confirmation on my valid email id.
  response time should be 10 seconds.
  •Large number of users can make it’s performance slower.
 ### 3.2.4 Safety Requirements:
-    • System use must not cause any harm to human users
+    • System use must not cause any harm to human users.
