@@ -161,14 +161,20 @@ We will have 6 main features in our project. Each member will implement 2 featur
 There will be some sub-features under the main features. These features are going to 
 described as “User Story” format.
 ### 3.1.1-
-  **As a user** I am a Customer or an admin 
+  **As a user** I am a Customer or an admin
+ 
   **I want to** do the registration on this website 
+
   **So that**t, I can buy cloths through this website or access the ordering process. 
+
   **Confirmation/Acceptance:**
+
   There should be a few confirmation or pop up notification in the page.
+
   • Shop owner (Admin) and customer will provide the first name, last name, email address, 
 user name re-type password and password. Admin/ customer will get a confirmation 
 mail. Like, Registration completed successfully.
+
   • For username choosing Admin/customer can get message “This user name is already 
 exists”.
   • If Admin/Customer missed anything to fill-up he/she can get message "Please give your 
@@ -249,6 +255,6 @@ confirmation on my valid email id.
 • Fast Response Time for User Login the average response time for user login after
  entering user name and password should be no more than 5 seconds and the maximum
  response time should be 10 seconds.
- •Large number of users can make it’s performance slower.
+•Large number of users can make it’s performance slower.
 ### 3.2.4 Safety Requirements:
-    • System use must not cause any harm to human users.
+• System use must not cause any harm to human users.
