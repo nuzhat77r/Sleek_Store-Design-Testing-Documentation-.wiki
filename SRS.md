@@ -116,11 +116,11 @@ availability, physical shop Address.
 ## Customer Registration: 
    To order something customer needs to register first. Name, id, address, 
 phone number will be saved on DBMS.
-## Update Info/Delete Info: 
+   ### Update Info/Delete Info: 
    Customer can update/delete his/her info
 ## Login-Customer: 
    After registration, user needs to login with personal email id, password. 
-   Logout: Customer can log out
+   ### Logout: Customer can log out
 ## Change Password: 
    Customer/User can change or reset their password.
 ## Cart: 
@@ -128,8 +128,8 @@ phone number will be saved on DBMS.
 ## Give Orders & Payment:
    With product list, customer can give Order. Selected items from cart 
 will be ordered.
- Order received: Till now received order of that customer will be shown.
- Order running: Till now running order will be shown once the order has done then 
+ ### Order received: Till now received order of that customer will be shown.
+ ### Order running: Till now running order will be shown once the order has done then 
 automatically the order will be shift on received order.
 ## 2.3 Operating Environment
 Operating environment for the online clothing store is listed below:
