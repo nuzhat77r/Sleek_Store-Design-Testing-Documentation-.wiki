@@ -14,18 +14,18 @@
 ### 1 Introduction 1
     1.1 Purpose . . . . . . . . . . . . . . . . . . . . . . . 1
     1.2 Intended Audience . . . . . . . . . . . . . . . . . . 1
-    1.3 Intended Use . . . . . . . . . . . . . . . .. . . . . 1/2
+    1.3 Intended Use . . . . . . . . . . . . . . . .. . . . .(1-2)
     1.4 Product Scope . . . . . . . . . . . . . . . . . . . . 2
     1.5 Risk Definition . . . . . . . . . . . . . . . . . . . 2
 ### 2 Overall Description 3 
     2.1 User Classes and Characteristics . . . . . . . . . . .3
-    2.2 User Needs . . .  . . . . . . . . . . . . . . . . . . 3/4
+    2.2 User Needs . . .  . . . . . . . . . . . . . . . . . .(3-4)
     2.3 Operating Environment . . . . . . . . . . . . . . . . 4
     2.4 Constraints . . . . . . . . . . . . . . . . . . . . . 4
     2.5 Assumptions . . . . . . . . . . . . . . . . . . . . . 5
 ### 3 Requirements 6 
     3.1 Functional Requirements . . . . .. . . . . . . . . . (6-9)
-    3.2 Non Functional Requirements . . . . . . . . . . . .. 9/10
+    3.2 Non Functional Requirements . . . . . . . . . . . .. (9-10)
  
  
  
@@ -117,10 +117,11 @@ availability, physical shop Address.
    To order something customer needs to register first. Name, id, address, 
 phone number will be saved on DBMS.
    ### Update Info/Delete Info: 
-   Customer can update/delete his/her info
+       Customer can update/delete his/her info
 ## Login-Customer: 
    After registration, user needs to login with personal email id, password. 
-   ### Logout: Customer can log out
+   ### Logout: 
+       Customer can log out
 ## Change Password: 
    Customer/User can change or reset their password.
 ## Cart: 
@@ -128,8 +129,10 @@ phone number will be saved on DBMS.
 ## Give Orders & Payment:
    With product list, customer can give Order. Selected items from cart 
 will be ordered.
- ### Order received: Till now received order of that customer will be shown.
- ### Order running: Till now running order will be shown once the order has done then 
+ ### Order received: 
+     Till now received order of that customer will be shown.
+ ### Order running:
+     Till now running order will be shown once the order has done then 
 automatically the order will be shift on received order.
 ## 2.3 Operating Environment
 Operating environment for the online clothing store is listed below:
