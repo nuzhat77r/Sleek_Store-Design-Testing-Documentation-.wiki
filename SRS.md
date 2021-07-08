@@ -12,20 +12,35 @@
 
 # Contents
 ### 1 Introduction 1
+
     1.1 Purpose . . . . . . . . . . . . . . . . . . . . . . . 1
+
     1.2 Intended Audience . . . . . . . . . . . . . . . . . . 1
+
     1.3 Intended Use . . . . . . . . . . . . . . . .. . . . .(1-2)
+
     1.4 Product Scope . . . . . . . . . . . . . . . . . . . . 2
+
     1.5 Risk Definition . . . . . . . . . . . . . . . . . . . 2
+
 ### 2 Overall Description 3 
+
     2.1 User Classes and Characteristics . . . . . . . . . . .3
+
     2.2 User Needs . . .  . . . . . . . . . . . . . . . . . .(3-4)
+
     2.3 Operating Environment . . . . . . . . . . . . . . . . 4
+
     2.4 Constraints . . . . . . . . . . . . . . . . . . . . . 4
+
     2.5 Assumptions . . . . . . . . . . . . . . . . . . . . . 5
+
 ### 3 Requirements 6 
+
     3.1 Functional Requirements . . . . .. . . . . . . . . . (6-9)
+
     3.2 Non Functional Requirements . . . . . . . . . . . .. (9-10)
+
  
  
  
@@ -112,28 +127,48 @@ first of all, Customers should need the information before they consume anything
 system. Our Web-application shall contain detailed information about the product, price, 
 availability, physical shop Address. 
 ## Searching item: 
+
    User can search item by their needs and can get info about that product. 
+
 ## Customer Registration: 
+
    To order something customer needs to register first. Name, id, address, 
 phone number will be saved on DBMS.
+
    ### Update Info/Delete Info: 
+
        Customer can update/delete his/her info.
+
 ## Login-Customer: 
-   After registration, user needs to login with personal email id, password. 
+
+   After registration, user needs to login with personal email id, password.
+ 
    ### Logout: 
+
        Customer can log out.
+
 ## Change Password: 
+
    Customer/User can change or reset their password.
+
 ## Cart: 
+
    Products can add to cart or can be removed from cart.
+
 ## Give Orders & Payment:
+
    With product list, customer can give Order. Selected items from cart 
 will be ordered.
+
  ### Order received: 
+
      Till now received order of that customer will be shown.
+
  ### Order running:
+
      Till now running order will be shown once the order has done then 
 automatically the order will be shift on received order.
+
 ## 2.3 Operating Environment
 Operating environment for the online clothing store is listed below:
  • Distributed database: MySQL.
@@ -141,20 +176,31 @@ Operating environment for the online clothing store is listed below:
  • Back-end: Python, Django Framework
  • Front-end: HTML, CSS, JavaScript.
 ## 2.4 Constraints:
+
 • A computer or a smart phone device will be needed to access the site.
+
 • We have to develop the application in Python language.
+
 • Client’s OS environment must be windows as the developed system works on windows.
+
 • We have to finish our project within 8 weeks.
+
 ## 2.5 Assumptions
+
 As it’s an online clothing store, it will be a web based platform, so 
+
 • A good internet connection will be required to access the website.It will be assumed 
 that the users will possess good internet connectivity. (web browsing and can interact 
 with website.)
+
 • Also, it is assumed that the user is familiar with the usage of smartphone as smart 
 phone access will be needed. 
+
 • Users will have to register using email address, so it is assumed that the will have one. 
+
 • The user interface will be in Basic English, so it is assumed that the user will have basic 
 knowledge of English.
+
 # Chapter 3.......................................................................page(6-10)
 ## 3.1 Functional Requirements (User Story)
 We will have 6 main features in our project. Each member will implement 2 features. 
@@ -250,7 +296,7 @@ and Login first. As the admin needs the customer information to process the orde
 
 **I want to** change my registration password.
 
-**So that, **I can get back my previous account in the clothing store.
+**So that,** I can get back my previous account in the clothing store.
 
 **Confirmation/Acceptance:**
 
