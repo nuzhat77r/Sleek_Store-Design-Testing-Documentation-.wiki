@@ -177,84 +177,141 @@ mail. Like, Registration completed successfully.
 
   • For username choosing Admin/customer can get message “This user name is already 
 exists”.
+
   • If Admin/Customer missed anything to fill-up he/she can get message "Please give your 
-email first".
+email first". 
+
   • User/admin can get message like "Please give your pin number which is sent to your 
 valid email account" for identity verification.
-As a user I am a customer. 
-I want to search my desirable dress which I want to look at.
-So that, I can get my dress as soon as possible.
-Confirmation/Acceptance criteria:
+### 3.1.2-
+**As a user** I am a customer. 
+
+**I want to** search my desirable dress which I want to look at.
+
+**So that,** I can get my dress as soon as possible.
+
+**Confirmation/Acceptance criteria:**
+
   • After signing up as customer with my email, in the search shop menu, customer will able to find 
 the cloth easily. 
+
   • If any product is not available than the page will pop customer out with message “Product not 
 found”.
+
   • Customer can see some products are already sorted by their category.
+
   • Customer can categorize the product by their price, name.
+
   • Customer can also see the stocked out products and can give a request to the admin to restock 
 it.
+
 ### 3.1.3-
-**As a user** I might be a customer or a admin. 
+**As a user** I might be a customer or a admin.
+ 
 **I want to** login on the website.
+
 **So that,** I can be able to buy (customer) or sell (admin) products.
+
 **Confirmation/Acceptance criteria:**
+
 • In order to login, Customer/Admin requires to have an email address, first name, last name, 
 contact number
+
 • Then customer/admin need to put password.
+
 • After getting verification confirmation from email, login process will be completed.
+
 • Customer/Admin can’t do the transection/order process without login.
+
 ### 3.1.4-
 **As a user:** I am a customer.
+
 **I want to** add my desirable cloths to cart. 
+
 **So that,** I can give order my chosen dress.
+
 **Confirmation/Acceptance criteria:**
+
 • There will be displayed some dresses in the home page. From there Customer can add the dress 
 to cart. The quantity, product id, customer name, address, id will be saved into Admin’s 
 database.
+
 • If Customer change his/her mind not to buy that product he can delete that product from cart.
 The quantity, product id, name, address, id will be deleted from Admin’s database.
  Customer can also search product by name, price, material and can add them to cart.
+
 • To add the products on cart and to proceed on buying that product Customer need to Register
 and Login first. As the admin needs the customer information to process the orders. 
+
 • Customer can see the payment and review option 
+
 ### 3.1.5-
 **As a user:** I am a customer.
+
 **I want to** change my registration password.
+
 **So that, **I can get back my previous account in the clothing store.
+
 **Confirmation/Acceptance:**
+
 • Customer will click on the forgot password in the login section.
+
 • Customer will get a verification number in my previously used email account.
+
 • Admin will ask for that pin number.
+
 • Customer will put that pin number and get a space to set a new password.
+
 • Customer can recover his/her previously created account and edit my previous delivery 
 address.
+
 • Customer’s new data will be updated on Admin’s database.
+
 ### 3.1.6-
 **As a user** I am a customer.
+
 **I want to** give order and clear my payments.
+
 **So that,** I can give order my cloths and get it as soon as possible.
+
 **Confirmation/Acceptance criteria:**
+
 • After signing up as provider with a unique email, I can see my name, address, phone 
 number. 
+
 • By shop id I can see the product details, quantity, payable amount for that product.
+
 • I can see the payment method and choose one of them. After payment I can get 
 confirmation on my valid email id.
+
 • Admin can see my details and payment card id through database.
+
 ## 3.2 Non Functional Requirements
 ### 3.2.1 Security Requirements:
  • The system will use a secure database.
+
  • Normal users can just read or write information but they can not edit or modify existing
  information.
+
  • Encrypt users’ private and payment information.
+
  • Show the right content to the right audience.
+
 ### 3.2.2 Ethical Requirements:
 • Giving customers their deserved amount of points.
+
 • Keeping customer purchase history private.
+
 ### 3.2.3 Performance Requirements:
 • Maximum people should be able to concurrently visit the website.
+
 • Fast Response Time for User Login the average response time for user login after
  entering user name and password should be no more than 5 seconds and the maximum
  response time should be 10 seconds.
+
 •Large number of users can make it’s performance slower.
+
 ### 3.2.4 Safety Requirements:
+
 • System use must not cause any harm to human users.
+
