@@ -13,15 +13,15 @@
 # Contents
 ### 1 Introduction 1
 
-    1.1 Purpose . . . . . . . . . . . . . . . . . . . . . . . 1
+1.1 Purpose . . . . . . . . . . . . . . . . . . . . . . . 1
 
-    1.2 Intended Audience . . . . . . . . . . . . . . . . . . 1
+1.2 Intended Audience . . . . . . . . . . . . . . . . . . 1
 
-    1.3 Intended Use . . . . . . . . . . . . . . . .. . . . .(1-2)
+1.3 Intended Use . . . . . . . . . . . . . . . .. . . . .(1-2)
 
-    1.4 Product Scope . . . . . . . . . . . . . . . . . . . . 2
+1.4 Product Scope . . . . . . . . . . . . . . . . . . . . 2
 
-    1.5 Risk Definition . . . . . . . . . . . . . . . . . . . 2
+1.5 Risk Definition . . . . . . . . . . . . . . . . . . . 2
 
 ### 2 Overall Description 3 
 
@@ -135,17 +135,17 @@ availability, physical shop Address.
    To order something customer needs to register first. Name, id, address, 
 phone number will be saved on DBMS.
 
-   ### Update Info/Delete Info: 
+### Update Info/Delete Info: 
 
-       Customer can update/delete his/her info.
+Customer can update/delete his/her info.
 
 ## Login-Customer: 
 
    After registration, user needs to login with personal email id, password.
  
-   ### Logout: 
+### Logout: 
 
-       Customer can log out.
+Customer can log out.
 
 ## Change Password: 
 
@@ -160,21 +160,27 @@ phone number will be saved on DBMS.
    With product list, customer can give Order. Selected items from cart 
 will be ordered.
 
- ### Order received: 
+### Order received: 
 
-     Till now received order of that customer will be shown.
+Till now received order of that customer will be shown.
 
- ### Order running:
+### Order running:
 
-     Till now running order will be shown once the order has done then 
+Till now running order will be shown once the order has done then 
 automatically the order will be shift on received order.
 
 ## 2.3 Operating Environment
+
 Operating environment for the online clothing store is listed below:
+
  • Distributed database: MySQL.
+
  • Operating system: Windows/ Linux/ MAC.
- • Back-end: Python, Django Framework
+
+ • Back-end: Python, Django Framework.
+
  • Front-end: HTML, CSS, JavaScript.
+
 ## 2.4 Constraints:
 
 • A computer or a smart phone device will be needed to access the site.
