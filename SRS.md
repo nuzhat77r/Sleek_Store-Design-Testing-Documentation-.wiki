@@ -11,19 +11,19 @@
  7th July 2021
 
 # Contents
-## 1 Introduction 1
+### 1 Introduction 1
  ### 1.1 Purpose . . . . . . . . . . . . . . . . . . . . . . . 1
  ### 1.2 Intended Audience . . . . . . . . . . . . . . . . . . 1
  ### 1.3 Intended Use . . . . . . . . . . . . . . . .. . . . . 1/2
  ### 1.4 Product Scope . . . . . . . . . . . . . . . . . . . . 2
  ### 1.5 Risk Definition . . . . . . . . . . . . . . . . . . . 2
-## 2 Overall Description 3 
+### 2 Overall Description 3 
  ### 2.1 User Classes and Characteristics . . . . . . . . . . .3
  ### 2.2 User Needs . . .  . . . . . . . . . . . . . . . . . . 3/4
  ### 2.3 Operating Environment . . . . . . . . . . . . . . . . 4
  ### 2.4 Constraints . . . . . . . . . . . . . . . . . . . . . 4
  ### 2.5 Assumptions . . . . . . . . . . . . . . . . . . . . . 5
-## 3 Requirements 6 
+### 3 Requirements 6 
  ### 3.1 Functional Requirements . . . . .. . . . . . . . . . (6-9)
  ### 3.2 Non Functional Requirements . . . . . . . . . . . .. 9/10
  
@@ -31,7 +31,7 @@
  
  
  
-# Chapter 1………………………………………………………………page 1 
+# Chapter 1...........................................................................page 1-2
 # Introduction
 ## 1.1 Purpose
 Online Clothing Store system is based on the concept of shopping online during this pandemic 
@@ -57,7 +57,7 @@ exposure. The rest of the SRS contains every detail required for the software to
 effectively.
 ### • Developers:
 Developers can use this SRS to easily understand what’s the project about, which part they 
-should focus more, which part to improve.…………………………………………………………………………..................................2
+should focus more, which part to improve.
 ### • Project Testers:
 Testers can use this SRS to test the software as per requirements. This will make the testing 
 more organised as from SRS testers can easily get the idea .
@@ -82,7 +82,7 @@ stores
 8. User can send gifts to family, friends and relatives
 ## 1.5 Risk Definitions
 System use must not cause any harm to human users.
-# Chapter 2……………………………………………………………….........................3
+# Chapter 2...........................................................................page (3-5)
 # Overall Description
 We are going to build a web based application that will be based on a online ecommerce site 
 which is basically a online clothing store. In this COVID-19 situation people can easily buy their 
@@ -110,7 +110,7 @@ with clothing will be there in all over the country. By which the customers can 
 items faster than ever as the vehicle which is like a shop itself will reach the spot directly. Well 
 first of all, Customers should need the information before they consume anything from the 
 system. Our Web-application shall contain detailed information about the product, price, 
-availability, physical shop Address. …………………………………………………………………………..................................4
+availability, physical shop Address. 
 ## Searching item: User can search item by their needs and can get info about that product. 
 ## Customer Registration: To order something customer needs to register first. Name, id, address, 
 phone number will be saved on DBMS.
@@ -134,7 +134,7 @@ Operating environment for the online clothing store is listed below:
 • A computer or a smart phone device will be needed to access the site.
 • We have to develop the application in Python language.
 • Client’s OS environment must be windows as the developed system works on windows.
-• We have to finish our project within 8 weeks.…………………………………………………………………………..................................5
+• We have to finish our project within 8 weeks.
 ## 2.5 Assumptions
 As it’s an online clothing store, it will be a web based platform, so 
 • A good internet connection will be required to access the website.It will be assumed 
@@ -145,7 +145,7 @@ phone access will be needed.
 • Users will have to register using email address, so it is assumed that the will have one. 
 • The user interface will be in Basic English, so it is assumed that the user will have basic 
 knowledge of English.
-# Chapter 3………………………………………………………………..............................6
+# Chapter 3.......................................................................page(6-10)
 ## 3.1 Functional Requirements (User Story)
 We will have 6 main features in our project. Each member will implement 2 features. 
 There will be some sub-features under the main features. These features are going to 
@@ -164,8 +164,7 @@ exists”.
 • If Admin/Customer missed anything to fill-up he/she can get message "Please give your 
 email first".
 • User/admin can get message like "Please give your pin number which is sent to your 
-valid email account" for identity verification.…………………………………………………………………………..................................7
-### 3.1.2-
+valid email account" for identity verification.
 As a user I am a customer. 
 I want to search my desirable dress which I want to look at.
 So that, I can get my dress as soon as possible.
@@ -187,7 +186,7 @@ Confirmation/Acceptance criteria:
 contact number
 • Then customer/admin need to put password.
 • After getting verification confirmation from email, login process will be completed.
-• Customer/Admin can’t do the transection/order process without login.…………………………………………………………………………..................................8
+• Customer/Admin can’t do the transection/order process without login.
 ### 3.1.4-
 As a user: I am a customer.
 I want to add my desirable cloths to cart. 
@@ -213,7 +212,7 @@ Confirmation/Acceptance:
 • Customer will put that pin number and get a space to set a new password.
 • Customer can recover his/her previously created account and edit my previous delivery 
 address.
-• Customer’s new data will be updated on Admin’s database.…………………………………………………………………………..................................9
+• Customer’s new data will be updated on Admin’s database.
 ### 3.1.6-
 As a user I am a customer.
 I want to give order and clear my payments.
@@ -234,7 +233,7 @@ confirmation on my valid email id.
  • Show the right content to the right audience.
 ### 3.2.2 Ethical Requirements:
 • Giving customers their deserved amount of points.
-• Keeping customer purchase history private.…………………………………………………………………………..................................10
+• Keeping customer purchase history private.
 ### 3.2.3 Performance Requirements:
 • Maximum people should be able to concurrently visit the website.
 • Fast Response Time for User Login the average response time for user login after
