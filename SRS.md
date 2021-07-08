@@ -12,11 +12,11 @@
 
 # Contents
 ### 1 Introduction 1
-    <1.1 Purpose . . . . . . . . . . . . . . . . . . . . . . . 1>
+    1.1 Purpose . . . . . . . . . . . . . . . . . . . . . . . 1
     1.2 Intended Audience . . . . . . . . . . . . . . . . . . 1
- ### 1.3 Intended Use . . . . . . . . . . . . . . . .. . . . . 1/2
- ### 1.4 Product Scope . . . . . . . . . . . . . . . . . . . . 2
- ### 1.5 Risk Definition . . . . . . . . . . . . . . . . . . . 2
+    1.3 Intended Use . . . . . . . . . . . . . . . .. . . . . 1/2
+    1.4 Product Scope . . . . . . . . . . . . . . . . . . . . 2
+    1.5 Risk Definition . . . . . . . . . . . . . . . . . . . 2
 ### 2 Overall Description 3 
  ### 2.1 User Classes and Characteristics . . . . . . . . . . .3
  ### 2.2 User Needs . . .  . . . . . . . . . . . . . . . . . . 3/4
