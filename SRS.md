@@ -1,4 +1,4 @@
-[SRS](https://drive.google.com/file/d/12pFOA_afokDEFClyckozpS7dFesQ0Rix/view?usp=sharing)# Software Requirements Specification 
+# Software Requirements Specification 
 # for 
 # Online Clothing Store
 
