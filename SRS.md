@@ -1,14 +1,22 @@
 # Software Requirements Specification 
 # for 
 # Online Clothing Store
- Team Members
- Nuzhat Raisa-181352642
- Nafisa Salsabil Zaman-1811202042
- Tanvirul Hassan-182949642
+
+Team Members
+
+Nuzhat Raisa-181352642
+
+Nafisa Salsabil Zaman-1811202042
+
+Tanvirul Hassan-182949642
+
  
- North South University
- Software Engineering (CSE - 327)
- 7th July 2021
+North South University
+
+Software Engineering (CSE - 327)
+
+7th July 2021
+
 
 # Contents
 ### 1 Introduction 1
@@ -126,47 +134,48 @@ items faster than ever as the vehicle which is like a shop itself will reach the
 first of all, Customers should need the information before they consume anything from the 
 system. Our Web-application shall contain detailed information about the product, price, 
 availability, physical shop Address. 
-## Searching item: 
 
-   User can search item by their needs and can get info about that product. 
+**Searching item:** 
 
-## Customer Registration: 
+User can search item by their needs and can get info about that product. 
 
-   To order something customer needs to register first. Name, id, address, 
+**Customer Registration:** 
+
+To order something customer needs to register first. Name, id, address, 
 phone number will be saved on DBMS.
 
-### Update Info/Delete Info: 
+     Update Info/Delete Info: 
 
-Customer can update/delete his/her info.
+     Customer can update/delete his/her info.
 
-## Login-Customer: 
+**Login-Customer:** 
 
-   After registration, user needs to login with personal email id, password.
+After registration, user needs to login with personal email id, password.
  
-### Logout: 
+     Logout: 
 
-Customer can log out.
+     Customer can log out.
 
-## Change Password: 
+**Change Password:** 
 
-   Customer/User can change or reset their password.
+Customer/User can change or reset their password.
 
-## Cart: 
+**Cart: **
 
-   Products can add to cart or can be removed from cart.
+Products can add to cart or can be removed from cart.
 
-## Give Orders & Payment:
+**Give Orders & Payment:**
 
-   With product list, customer can give Order. Selected items from cart 
+With product list, customer can give Order. Selected items from cart 
 will be ordered.
 
-### Order received: 
+     Order received: 
 
-Till now received order of that customer will be shown.
+     Till now received order of that customer will be shown.
 
-### Order running:
+     Order running:
 
-Till now running order will be shown once the order has done then 
+      Till now running order will be shown once the order has done then 
 automatically the order will be shift on received order.
 
 ## 2.3 Operating Environment
@@ -266,14 +275,22 @@ it.
 
 **Confirmation/Acceptance criteria:**
 
-• In order to login, Customer/Admin requires to have an email address, first name, last name, 
-contact number
+•	User logged in and refer to home page
 
-• Then customer/admin need to put password.
+•	User can automatically login if he/she clicked on tick – “Remember Me”
 
-• After getting verification confirmation from email, login process will be completed.
+•	User can uncheck “Remember me” if she doesn’t want to stay logged in .
 
-• Customer/Admin can’t do the transection/order process without login.
+•	If she/he put any wrong information during login she/he can get message. Like
+
+Wrong password – “Incorrect password, please try again”
+
+For wrong typing or wrong name - “Incorrect user name, please try again”
+
+Invalid email - “Email address in wrong format”
+
+•User can move to the password reset option through login page
+
 
 ### 3.1.4-
 **As a user:** I am a customer.
