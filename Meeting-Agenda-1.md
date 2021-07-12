@@ -1,6 +1,7 @@
 ### Date/Location:
 5th July 2021 at 9.00 P.M.
-### Platform: Google Meet
+### Platform: 
+Google Meet
 ### Information Updates/Reminders:
 * We have 9 weeks to complete this project. But we’ll have a target to complete it within 7 weeks.
 * Everyone requested to use Git, Github wiki, Trello, Slack for any updates regarding this project. This will also show each member’s participation.
