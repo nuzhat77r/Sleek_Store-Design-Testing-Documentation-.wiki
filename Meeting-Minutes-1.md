@@ -13,15 +13,15 @@
 * Research about at least two coding standards.
 
 **Allocated team members:**
-               <Actions>
-   <Allocated Team Members>
-                <Deadline>
-Documentation Tool
-            NR,TH,NSZ
-15th July,2021
-Research Coding Standards
-            NR,TH,NSZ
-15th July,2021
+|         Actions         | Allocated Team Members|   Deadline   |
+|:------------------------|:----------------------|:-------------|
+|Documentation Tool       |       NR,TH,NSZ       |15th July,2021|
+|Research Coding Standards|       NR,TH,NSZ       |15th July,2021|
+
+               
+
+
+   
 
 
 
