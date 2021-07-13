@@ -4,13 +4,13 @@
 
 **Platform:** Google Meet
 
-**Attendees:**Nuzhat Raisa (NR),Tanvirul Hasan (TH), Nafisa Salsabil Zaman(NSZ)
+**Attendees:** Nuzhat Raisa (NR),Tanvirul Hasan (TH), Nafisa Salsabil Zaman(NSZ)
 
 **Start Time:** 9.00pm.
 
 **End Time:** 9:45 pm.
 
-###Decisions:
+### Decisions:
 * HTML, CSS, and JAVASCRIPT languages are selected for this project.
 * We will use My SQL as a Database.
 * Django selected as a framework.
