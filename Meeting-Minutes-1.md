@@ -1,9 +1,10 @@
-###Date/Location:
+###Date/### Location:
 
 **Date:** 6th July 2021
 **Platform:** Google Meet
 
 ###Attendees:
+
 Nuzhat Raisa (NR),Tanvirul Hasan (TH), Nafisa Salsabil Zaman(NSZ)
 
 Start Time: 9.00pm.
