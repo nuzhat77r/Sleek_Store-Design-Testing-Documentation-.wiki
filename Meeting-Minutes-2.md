@@ -20,6 +20,7 @@
 * Complete UI draft for each function.
 
               |        Action                                  |Allocated team members|  Deadlines   |
+              |:-----------------------------------------------|:---------------------|:-------------|
               |    Use case diagram                            |        NR,TH         |24th July,2020|
               |    Use case details                            |        MS, MA 	      |24th July,2020|
               |Create a draft UI for “Login Page “ use case    |          NR          |24th July,2020|
