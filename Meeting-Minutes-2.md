@@ -19,15 +19,15 @@
 
 * Complete UI draft for each function.
 
-              |        Action                                  |Allocated team members|  Deadlines   |
-              |:-----------------------------------------------|:---------------------|:-------------|
-              |    Use case diagram                            |        NR,TH         |24th July,2020|
-              |    Use case details                            |        MS, MA 	      |24th July,2020|
-              |Create a draft UI for “Login Page “ use case    |          NR          |24th July,2020|
-              |Create a drafts UI for “Home Page” use case     |          NR          |24th July,2020|                                                  
-              |Create a draft UI for “Customer Page” use case  |          TH          |24th July,2020|
-              |Create a draft UI for “Admin/Seller ” use case  |          TH          |24th July,2020|
-              |Create a draft Ul for “Search Product” use case |          NR          |24th July,2020|
-              |Create a draft Ul for “Payment”use case         |          TH          |24th July,2020|
-              |Create a draft Ul for “Cart” use case           |          NR          |24th July,2020|
-              |Create a draft Ul for “Registration”use case    |          TH          |24th July,2020|
+|        Action                                  |Allocated team members|  Deadlines   |
+|:-----------------------------------------------|:---------------------|:-------------|
+|    Use case diagram                            |        NR,TH         |24th July,2020|
+|    Use case details                            |        MS, MA 	|24th July,2020|
+|Create a draft UI for “Login Page “ use case    |          NR          |24th July,2020|
+|Create a drafts UI for “Home Page” use case     |          NR          |24th July,2020|                                                  
+|Create a draft UI for “Customer Page” use case  |          TH          |24th July,2020|
+|Create a draft UI for “Admin/Seller ” use case  |          TH          |24th July,2020|
+|Create a draft UI for “Search Product” use case |          NR          |24th July,2020|
+|Create a draft UI for “Payment”use case         |          TH          |24th July,2020|
+|Create a draft UI for “Cart” use case           |          NR          |24th July,2020|
+|Create a draft UI for “Registration”use case    |          TH          |24th July,2020|
