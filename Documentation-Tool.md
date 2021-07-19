@@ -17,10 +17,10 @@ Link:
 
 ### Source Code:
 
-[https://drive.google.com/file/d/16UH1OuLTd3ibSyzyLYymfE-G4Wd4uzcM/view?usp=sharing](Source Code)
-
+<img src="https://drive.google.com/file/d/16UH1OuLTd3ibSyzyLYymfE-G4Wd4uzcM/view?usp=sharing">
 
 ### HTML Documentation:
+<img src="https://drive.google.com/file/d/1KsSiSokEG_iPHWhsUT4k1Jsu5FeuSHoZ/view?usp=sharing">
 
-[https://drive.google.com/file/d/1KsSiSokEG_iPHWhsUT4k1Jsu5FeuSHoZ/view?usp=sharing](HTML)
+
 
