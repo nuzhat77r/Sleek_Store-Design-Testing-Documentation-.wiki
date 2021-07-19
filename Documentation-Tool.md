@@ -17,10 +17,9 @@ Link:
 
 ### Source Code:
 
-<img src="https://drive.google.com/file/d/16UH1OuLTd3ibSyzyLYymfE-G4Wd4uzcM/view?usp=sharing" height="500" width="1000"/>
+
 
 ### HTML Documentation:
-<img src="https://drive.google.com/file/d/1KsSiSokEG_iPHWhsUT4k1Jsu5FeuSHoZ/view?usp=sharing" height="500" width="1000"/>
-
+![](https://user-images.githubusercontent.com/61469465/126212271-e87e6db2-0323-4c92-b38e-80e66a6b773f.jpg)
 
 
