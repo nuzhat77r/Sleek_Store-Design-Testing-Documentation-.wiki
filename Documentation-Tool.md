@@ -10,7 +10,7 @@ Link:
 
 **Documentation with Sphinx:** 
 
-Auto-Generated Python Documentation with Sphinx (See comments for update fix)
+
 
 ### Source Code Documentation Example:
 
