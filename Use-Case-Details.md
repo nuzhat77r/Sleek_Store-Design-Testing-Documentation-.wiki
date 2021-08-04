@@ -39,7 +39,6 @@
 
 * **Unsuccessful:** Because of putting invalid user name, users might not get access to the web page.
 
-### Exception: Stay in the same page if possible.
 
 ## Title2: Search desired dress
 ### Actor: User
@@ -77,7 +76,8 @@
 
 * Successful: User can search dress successfully.
 * Unsuccessful: Due to server problem and dress stock-out  users can’t find the dress. Users can see an error message and system are asking for try again.
-* Exception : Stay in the same page if possible.
+* Exception : 
+Stay in the same page if possible.
 
 ## Title3: Login
 ### Actor: Customers
@@ -148,10 +148,6 @@ Exception: Stay in the same page if possible.
 * Successful: User can get information successfully.
 
 * Unsuccessful: Due to server problem user can’t request. User can see an error message and system are asking for try again.
-
-### Exception: 
-
-* Stay in the same page if possible.
 
 ## Title5: Payment
 
