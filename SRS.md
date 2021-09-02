@@ -135,7 +135,7 @@ first of all, Customers should need the information before they consume anything
 system. Our Web-application shall contain detailed information about the product, price, 
 availability, physical shop Address. 
 
-**Searching item:** 
+**Categorise item:** 
 
 User can search item by their needs and can get info about that product. 
 
@@ -247,11 +247,17 @@ valid email account" for identity verification.
 ### 3.1.2-
 **As a user** I am a customer. 
 
-**I want to** search my desirable dress which I want to look at.
+**I want to** search my desirable dress by categorised which I want to look at.
 
 **So that,** I can get my dress as soon as possible.
 
 **Confirmation/Acceptance criteria:**
+
+  • Customer can see some products are sorted by their category.
+  
+  • Customer can categorize the product by their price, name.
+
+  • Customer can also see the discounted products .
 
   • After signing up as customer with my email, in the search shop menu, customer will able to find 
 the cloth easily. 
@@ -259,12 +265,10 @@ the cloth easily.
   • If any product is not available than the page will pop customer out with message “Product not 
 found”.
 
-  • Customer can see some products are already sorted by their category.
+  
 
-  • Customer can categorize the product by their price, name.
 
-  • Customer can also see the stocked out products and can give a request to the admin to restock 
-it.
+  
 
 ### 3.1.3-
 **As a user** I might be a customer or a admin.
@@ -317,7 +321,7 @@ and Login first. As the admin needs the customer information to process the orde
 ### 3.1.5-
 **As a user:** I am a customer.
 
-**I want to** change my registration password.
+**I want to** change my registration password from my profile.
 
 **So that,** I can get back my previous account in the clothing store.
 
