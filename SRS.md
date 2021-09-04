@@ -321,7 +321,7 @@ and Login first. As the admin needs the customer information to process the orde
 ### 3.1.5-
 **As a user:** I am a customer.
 
-**I want to** change my registration password from my profile.
+**I want to** change my registration password from my created profile.
 
 **So that,** I can get back my previous account in the clothing store.
 
@@ -343,7 +343,7 @@ address.
 ### 3.1.6-
 **As a user** I am a customer.
 
-**I want to** give order and clear my payments.
+**I want to** give order and checkout.
 
 **So that,** I can give order my cloths and get it as soon as possible.
 
