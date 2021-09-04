@@ -20,5 +20,5 @@ Complete Coding for each function.
 |  Coding for “Login” function                |         NSZ          |3rd September,2021|
 |  Coding for “Product Category” function     |         NSZ          |3rd September,2021|
 |  Coding for “Search Product” function       |          TH          |3rd September,2021|                                                  
-|  Coding for “Order & Payment” function      |          TH          |3rd September,2021|
+|  Coding for “Order & Checkout” function     |          TH          |3rd September,2021|
 
